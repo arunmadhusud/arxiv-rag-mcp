@@ -1,0 +1,13 @@
+# PyTorch CPU-only
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+
+sentence-transformers
+transformers
+fastmcp
+groq
+chromadb
+httpx
+python-dotenv
+unstructured[pdf]
